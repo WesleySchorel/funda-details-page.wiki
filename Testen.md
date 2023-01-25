@@ -5,6 +5,9 @@
 
 ## Problemen:
 
+* De contrast aan de knoppen onderaan de website zijn lastig te lezen voor sommige gebruikers.
+* Aan een `<iframe>` moet een title toegevoegd worden.
+
 ![image](https://user-images.githubusercontent.com/112857487/214541432-a354cbba-eecd-429d-b1ab-61e0e757917a.png)
 
 ## Oplossingen:
