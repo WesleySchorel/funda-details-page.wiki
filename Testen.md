@@ -5,3 +5,4 @@ Problemen
 ![image](https://user-images.githubusercontent.com/112857487/214541432-a354cbba-eecd-429d-b1ab-61e0e757917a.png)
 
 Oplossingen:
+![image](https://user-images.githubusercontent.com/112857487/214541701-40ce7290-e70e-4fe7-9590-a128b30df411.png)
