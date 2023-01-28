@@ -17,3 +17,9 @@ Ik heb mijn website getest via Lighthouse. Hier kwam een score van 96 uit.
 * Ik heb een title toegevoegd aan de `<iframe>`.
 
 ![image](https://user-images.githubusercontent.com/112857487/214541701-40ce7290-e70e-4fe7-9590-a128b30df411.png)
+
+## Testen op navigatie doormiddel van het toetsenbord. 
+Ik heb mijn tab toets gebruikt en door middel van de tab toets kon ik overal op de website komen. Je kon knoppen bedienen en gebruiken door de spate en/of de enter knop op het toetsenbord. Alle interacties konden dus worden gebruikt door het toetsenbord. Ik kan nog een focus state toevoegen aan sommige buttons.
+
+## Navigatie met screenreader:
+Ik heb mijn website getest met een screenreader. De screenreader las alle content op de gewenste manier voor en kwam geen rare dingen tegen. De screenreader werkt dus zoals het moet.
