@@ -3,4 +3,4 @@
 ## 🎨 Ontwerpen
 ## 🔧 Bouwen
 ## 🚀 Integreren
-## ✅ Testen
+## ✅ [Testen](https://github.com/WesleySchorel/funda-details-page/wiki/Testen)
