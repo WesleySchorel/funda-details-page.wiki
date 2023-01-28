@@ -1,4 +1,4 @@
-# AnalyseAnalyseren
+# Analyseren
 De analysefase bestond uit twee onderdelen: De briefing en het doornemen van de via mail opgestuurde documenten en presentatie van de opdrachtgever. 
 De briefing was op Locatie bij Funda. Tijdens de briefing vertelde Lars Schuitema over wat Funda was en welke cijfers/statestieken hun bedrijf maandelijks en jaarlijks behaald. 
 
