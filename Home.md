@@ -1,1 +1,6 @@
-Mobile first
+# Navigatie
+## 🔍 Analyse
+## 🎨 Ontwerpen
+## 🔧 Bouwen
+## 🚀 Integreren
+## ✅ Testen
