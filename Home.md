@@ -1,5 +1,5 @@
 # Navigatie
-## 🔍 Analyse
+## 🔍 [Analyse](https://github.com/WesleySchorel/funda-details-page/wiki/Analyse)
 ## 🎨 Ontwerpen
 ## 🔧 Bouwen
 ## 🚀 Integreren
