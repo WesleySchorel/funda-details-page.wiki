@@ -6,3 +6,8 @@ https://www.figma.com/file/QJ6dtYVGW3l2DtFRx7eGdp/Object-(Externally-Shared)?nod
 
 ## Mobile first:
 
+## Desktop Schets:
+
+## Schetsen interactieve animaties:
+
+
