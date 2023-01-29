@@ -21,7 +21,7 @@ Interactieve schetsen voor de schets opdracht. Hiervan zal ik een paar verwerken
 ![20230128_215559](https://user-images.githubusercontent.com/112857487/215291068-5f6841b1-a090-4445-b95b-9dd14f9aecb4.jpg)
 ![20230128_215621](https://user-images.githubusercontent.com/112857487/215291069-0f2ae29e-5aad-45cc-99ae-6f1c0d573aec.jpg)
 
-## Br
+## Breakdown schets
 ![breakdown schets](https://user-images.githubusercontent.com/112857487/215316589-7cb7ff86-524e-4fff-9e55-b7228f1066d1.jpg)
-eakdown schets
+
 
